@@ -173,7 +173,7 @@ spec:
       automountServiceAccountToken: false
       containers:
         - name: frontend
-          image: ghcr.io/zaidanm16/kang-frontend:v3.2.2
+          image: ghcr.io/zaidanm16/kang-frontend:v3.2.3
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
