@@ -2,7 +2,7 @@ apiVersion: v2
 name: kang
 description: KANG frontend and backend with optional PostgreSQL, DragonflyDB, VictoriaMetrics, Ingress, or Gateway API
 type: application
-version: 3.2.4
+version: 3.2.5
 appVersion: "3.2.3"
 keywords:
   - kang

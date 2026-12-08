@@ -17,7 +17,7 @@ services:
       retries: 20
 
   backend:
-    image: ${BACKEND_IMAGE:-ghcr.io/zaidanm16/kang-backend:v1.2.1}
+    image: ${BACKEND_IMAGE:-ghcr.io/zaidanm16/kang-backend:v1.3.0}
     restart: unless-stopped
     depends_on:
       postgres:
